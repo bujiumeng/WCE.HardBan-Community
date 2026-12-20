@@ -1,0 +1,18 @@
+{
+  "apiVersion": 1,
+  "id": "wce.hardban",
+  "name": "云端黑名单（社区源码版）",
+  "author": "久",
+  "version": "1.4.53",
+  "supportedGameVersion": "2022.3",
+  "assembly": "WCE.HardBan.dll",
+  "entryType": "WceHardBan.Entry",
+  "description": "版本：1.4.53 社区源码版。原作者已停止维护。本版本默认仅使用本地反作弊、房间管理与名单功能，不连接原版线上服务。\n修复学生离座后原地走动、趴下时房主看不到位移，以及近身松绑被误判的问题。距离暂时无法核实时拦下请求，不记违规。修复正常使用手机、食物和火锅的音效误报。\n改进进房限流、共享名单复核、重连、移动检测、房间管理和结算计分。防透视投影避免占用真人名额，改善中途加入时的同步。\n重做 Y 键面板，增加名单搜索、上传预览、作者版本上报入口和操作确认。",
+  "tags": [
+    "Utility",
+    "multiplayer"
+  ],
+  "affectsNetworkMessages": false,
+  "dependencies": [],
+  "conflictsWith": []
+}

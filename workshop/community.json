@@ -1,0 +1,11 @@
+{
+  "version": "1.4.53",
+  "appId": "5175310",
+  "tags": [
+    "Utilities",
+    "Gameplay"
+  ],
+  "distribution": "community-source",
+  "required": false,
+  "configured": false
+}
